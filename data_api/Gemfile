@@ -1,0 +1,24 @@
+source "https://rubygems.org"
+
+gem "roda"
+gem 'rackup'
+
+gem "rom"
+gem "rom-sql"
+gem "sqlite3"
+gem "gpgme"
+gem 'sidekiq'
+gem 'rack-protection'
+gem 'minitest'
+gem 'rack-test'
+
+
+<!-- Updated: 2024-09-03T11:40:00.640173 -->
+
+<!-- Updated: 2024-09-05T13:32:00.640173 -->
+
+<!-- Updated: 2024-10-02T15:58:00.640173 -->
+
+<!-- Updated: 2025-01-20T10:31:00.640173 -->
+
+<!-- Updated: 2025-02-08T10:59:00.640173 -->
